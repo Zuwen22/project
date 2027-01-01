@@ -487,9 +487,40 @@ footer
 		&:hover
 			background-color: $uber_color
 	.footer_apps
+		position: relative
+		display: grid
+		grid-template-columns: repeat(3, 1fr)
+		gap: 5px
 		justify-self: end
+		width: 296px
+		max-width: 100%
+		min-height: 44px
 		img
-			max-width: 100%
+			position: absolute
+			top: 50%
+			transform: translateY(-50%)
+			width: 100%
+			height: auto
+			pointer-events: none
+		a, button
+			position: relative
+			border-radius: 4px
+			&:focus-visible
+				outline: 3px solid #16778b
+		button
+			border: 0
+			padding: 0
+			background: transparent
+			cursor: pointer
+	#windows-info
+		position: fixed
+		inset: 0
+		margin: auto
+		max-width: min(90%, 340px)
+		padding: 18px
+		border: 1px solid #ccc
+		border-radius: 6px
+		text-align: center
 
 // .world
 // 	position: relative
