@@ -1,0 +1,578 @@
+html
+	scroll-padding-top: 62px
+
+header
+	position: relative
+
+nav
+	height: 50px
+	background-color: #212121
+	position: fixed
+	top: 0
+	width: 100%
+	z-index: 100
+
+.hamburger
+	display: none
+
+.menu
+	display: flex
+	justify-content: space-between
+	align-items: center
+	list-style: none
+	padding: 0 5%
+	margin: 0
+	&_link
+		display: block
+		padding: 13px 0
+		color: #fff
+		font-size: 15px
+		text-decoration: none
+		&:hover, &:focus-visible
+			color: #4ce2ff
+	&_item:not(:last-child)
+		border-right: 2px dotted #000
+		padding-right: 3%
+
+.subheader
+	background-color: rgba(0, 0, 0, .6)
+	top: 50px
+	position: absolute
+	width: 100%
+	.row
+		min-height: 84px
+	&_logo
+		display: inline-block
+		img
+			max-width: 100%
+	&_official
+		margin-top: 6px
+		font-size: 13px
+		color: #ddd
+	&_contacts
+		display: flex
+		align-items: center
+		justify-content: flex-end
+		gap: 24px
+	&_call
+		text-align: right
+		font-size: 12px
+		color: #fff
+	&_phone
+		display: block
+		text-align: right
+		text-decoration: none
+		font-size: 22px
+		color: #fff
+		white-space: nowrap
+		&:hover
+			color: #4ce2ff
+	&_btn
+		width: 172px
+		min-height: 46px
+		font-size: 14px
+
+.subheader_btn, .promo_btn
+	display: flex
+	justify-content: center
+	align-items: center
+	border-radius: 4px
+	box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .12)
+	background-image: linear-gradient(to top, $uber_color 0%, #4ce2ff 100%)
+	text-shadow: 1px 1px 0 rgba(0, 0, 0, .21)
+	text-decoration: none
+	text-transform: uppercase
+	color: #fff
+	+btn_hover
+	&:hover
+		color: #fff
+
+.promo
+	min-height: 800px
+	background: url(../img/uber_bg.jpg) center center/cover no-repeat
+	padding: 185px 0 100px
+	&_header
+		color: #FFFFFF
+		font-weight: 700
+		text-transform: uppercase
+		font-size: 60px
+		line-height: 60px
+		margin: 0
+		text-align: center
+	&_subheader
+		color: #FFFFFF
+		font-weight: 700
+		text-transform: uppercase
+		font-size: 36px
+		line-height: 36px
+		margin: 0
+		margin-top: 22px
+		text-align: center
+	&_descr
+		color: #FFFFFF
+		font-weight: 400
+		text-align: center
+		font-size: 18px
+		line-height: 24px
+		margin-top: 23px
+	&_btn
+		margin: 75px auto 0
+		width: 259px
+		min-height: 63px
+		font-size: 18px
+
+.label
+	margin: 0 auto
+	height: 24px
+	width: 112px
+	padding: 5px 12px
+	background-color: #000000
+	color: #ffffff
+	font-size: 11px
+	font-weight: 300
+	text-transform: uppercase
+	text-align: center
+	position: relative
+	z-index: 2
+	&_white
+		background-color: #fff
+		color: #000
+.title
+	max-width: 723px
+	text-transform: uppercase
+	margin: 0 auto
+	margin-top: 33px
+	font-size: 38px
+	font-weight: 700
+	line-height: 1.26
+	text-align: center
+	color: #222
+	position: relative
+	z-index: 2
+	&_white
+		color: #fff
+.subtitle
+	flex-grow: 0
+	max-width: 850px
+	margin: 10px auto 30px
+	font-size: 17px
+	text-align: center
+	font-weight: 400
+	color: #222
+	position: relative
+	z-index: 2
+	&_white
+		color: #fff
+.eight_reasons
+	padding: 71px 0 65px 0
+	//.container
+		// .advantages_btn
+		// 	display: block
+		// 	width: 113px
+		// 	height: 24px
+		// 	flex-grow: 0
+		// 	font-size: 11px
+		// 	font-weight: 400
+		// 	font-stretch: normal
+		// 	font-style: normal
+		// 	line-height: 1
+		// 	letter-spacing: normal
+		// 	text-align: center
+		// 	color: #fff
+		// 	text-transform: uppercase
+		// 	margin: 0 auto
+		// 	margin-top: 20px
+		// 	border: none
+		// 	width: 115px
+		// 	height: 27px
+		// 	flex-grow: 0
+		// 	padding: 2px 0 1px 2px
+		// 	background-color: #000
+	.eight_elipse
+		display: flex
+		justify-content: center
+		align-items: center
+		margin-right: 26px
+		width: 115px
+		height: 115px
+		background-color: $uber_color
+		border-radius: 100%
+	.eight_text
+		flex: 1
+		font-size: 15px
+		font-weight: 300
+		font-stretch: normal
+		font-style: normal
+		line-height: 1.4
+		letter-spacing: normal
+		line-height: 21px
+		text-align: left
+		color: #202020
+		span
+			font-size: 17px
+			font-weight: 400
+			line-height: 21px
+			color: $uber_color
+	.eight_items
+		display: flex
+		justify-content: center
+		align-items: center
+		margin-top: 35px
+.mobile
+	min-height: 864px
+	padding: 48px 0 80px 0
+	background: url(../img/mobile_bg.jpg) center center/cover no-repeat
+	.row
+		margin-top: 32px
+	&_item
+		position: relative
+		max-width: 320px
+		height: 280px
+		opacity: 0.9
+		margin: 0 auto
+		margin-bottom: 19px
+		background-size: cover
+		background-position: center
+		&_1
+			background-image: url(../img/MobileApp/Card1.jpg)
+		&_2
+			background-image: url(../img/MobileApp/Card2.jpg)
+		&_3
+			background-image: url(../img/MobileApp/Card3.jpg)
+		&_4
+			background-image: url(../img/MobileApp/Card4.jpg)
+		&_5
+			background-image: url(../img/MobileApp/Card5.jpg)
+		&_6
+			background-image: url(../img/MobileApp/Card6.jpg)
+		details
+			height: 100%
+			text-align: center
+			color: #fff
+			&[open]
+				background-color: rgba(0, 0, 0, .75)
+				.mobile_item_subtitle
+					padding-top: 24px
+					font-size: 18px
+				.mobile_item_plus:after
+					display: none
+			p
+				margin: 12px 16px 0
+				line-height: 1.4
+		&_subtitle
+			list-style: none
+			padding: 92px 12px 0
+			font-size: 24px
+			line-height: 1.29
+			cursor: pointer
+			&::-webkit-details-marker
+				display: none
+			&:focus-visible
+				outline: 3px solid #4ce2ff
+				outline-offset: -3px
+		&_plus
+			display: flex
+			align-items: center
+			justify-content: center
+			position: absolute
+			bottom: 25px
+			left: 50%
+			transform: translateX(-50%)
+			width: 36px
+			height: 36px
+			background-color: #000
+			border-radius: 50%
+			&:before, &:after
+				content: ''
+				position: absolute
+				width: 16px
+				height: 2px
+				background-color: $uber_color
+			&:after
+				transform: rotate(90deg)
+			&:hover
+				&:before, &:after
+					background-color: $uber_red
+
+// .uberX
+// 	position: relative
+// 	min-height: 899px
+// 	// padding: 57px 0 138px 0
+// 	// background: url('../img/World/Black_world.jpg'), url('../img/mobile_bg.jpg') center top, bottom/cover no-repeat
+// 	// background-repeat: no-repeat
+// 	// background-position: top, bottom
+// 	.car
+// 		position: absolute
+// 		bottom: 184px
+// 		top: 234px
+// 		left: 25%
+// 	.title_white
+// 		color: #ffffff
+// 	.label_white
+// 		color: #070716
+// 		background-color: #fff
+// 	.subtitle_white
+// 		color: #FFFfff
+// 	&_choise
+// 		padding-top: 57px
+// 		min-height: 500px
+// 		background: url(../img/World/Black_world.jpg) center center/cover no-repeat
+// 	&_car
+// 		padding: 211px 0 138px 0
+// 		min-height: 397px
+// 		background: url(../img/mobile_bg.jpg) center center/cover no-repeat
+// 		&_text
+// 			width: 327px
+// 			margin: 0 auto
+// 			font-size: 17px
+// 			font-weight: 300
+// 			line-height: 1.41
+// 			text-align: center
+// 			color: #222
+.uberX
+	position: relative
+	padding: 57px 0 85px
+	background: url(../img/mobile_bg.jpg) center center/cover no-repeat
+	&_car
+		position: relative
+		display: block
+		max-width: 100%
+		margin: 56px auto 0
+		z-index: 2
+	&_descr
+		max-width: 327px
+		margin: 0 auto
+		text-align: center
+		color: #222222
+		font-size: 17px
+		font-weight: 300
+		line-height: 24px
+	.black
+		position: absolute
+		top: 0
+		left: 0
+		height: 58%
+		width: 100%
+		background-color: #070716
+		z-index: 0
+
+.require
+	padding: 68px 0 84px 0
+	&_block
+		margin: 33px 0
+		&_nmb
+			margin-bottom: 0
+	&_title
+		color: #1ca8c3
+		font-size: 22px
+		font-weight: 400
+	&_list
+		list-style-type: none
+		padding-left: 50px
+		margin-top: 22px
+		li
+			//display: inline-block
+			position: relative
+			font-size: 17px
+			font-weight: 300
+			line-height: 24px
+			margin-bottom: 10px
+			&:before
+				content: ''
+				// display: inline-block
+				// vertical-align: middle
+				// transform: translate(-5px, -2px)
+				display: block
+				position: absolute
+				left: -31px
+				// top: 50%
+				// transform: translateY(-50%)
+				top: 3px
+				width: 21px
+				height: 20px
+				background: url("../icons/check/check_blue.png") center center/cover no-repeat
+	&_descr
+		margin-top: 25px
+		font-size: 17px
+		font-weight: 300
+		line-height: 24px
+		color: #1ca8c3
+	.warning
+		.require_title
+			color: $uber_red
+		.require_list
+			li
+				&:before
+					background: url("../icons/check/check_red.png") center center/cover no-repeat
+.world
+	position: relative
+	background-color: #080816
+	.container
+		display: flex
+		flex-direction: column
+		min-height: clamp(400px, 50vw, 720px)
+		padding-top: 46px
+		padding-bottom: 32px
+	&_allcities
+		position: relative
+		align-self: center
+		margin-top: auto
+		color: #4ce2ff
+		text-transform: uppercase
+		text-align: center
+		&:hover
+			color: #fff
+	&_bg
+		position: absolute
+		inset: 0
+		width: 100%
+		height: 100%
+		object-fit: contain
+		pointer-events: none
+
+footer
+	display: grid
+	grid-template-columns: 1fr auto 1fr
+	align-items: center
+	gap: 20px
+	padding: 14px 22px 26px
+	.container
+		grid-column: 2
+		grid-row: 1
+		padding: 0
+	.flex_cont
+		max-width: 450px
+		margin: 0 auto
+		text-align: center
+		&:before
+			content: ''
+			display: block
+			background-color: $uber_color
+			max-width: 298px
+			height: 5px
+			margin: 0 auto 20px
+		span
+			color: #16778b
+	.footer_main, .footer_more
+		display: flex
+		justify-content: center
+		flex-wrap: wrap
+		gap: 6px 16px
+		margin-bottom: 9px
+		a
+			text-decoration: none
+			&:hover
+				text-decoration: underline
+	.footer_main a
+		font-size: 20px
+		color: #222
+	.footer_more a
+		font-size: 14px
+		color: #666
+	.flex_cont_2
+		display: flex
+		gap: 8px
+		grid-column: 1
+		grid-row: 1
+	.flex_rounded
+		display: flex
+		justify-content: center
+		align-items: center
+		width: 35px
+		height: 35px
+		color: #fff
+		background-color: #000
+		border-radius: 50%
+		text-decoration: none
+		&:hover
+			background-color: $uber_color
+	.footer_apps
+		justify-self: end
+		img
+			max-width: 100%
+
+// .world
+// 	position: relative
+// 	min-height: 717px
+// 	padding: 49px 0
+// 	background: url('../img/bg/map.jpg') center (center / cover) no-repeat
+// 	&_link
+// 		position: absolute
+// 		left: 50%
+// 		transform: translateX(-50%)
+// 		bottom: 49px
+// 		text-align: center
+// 		font-size: 15px
+// 		font-weight: 400
+// 		line-height: 68px
+// 		text-transform: uppercase
+// 		color: #1fbad6
+// 		&:hover
+// 			text-decoration: none
+// 			color: #fff
+// footer
+// 	padding: 14px 23px 39px 23px
+// 	a
+// 		&:hover
+// 			text-decoration: none
+// .footer
+// 	&_divider
+// 		width: 299px
+// 		height: 4px
+// 		background-color: #1fbad6
+// 		margin: 0 auto
+// 	&_wrapper
+// 		display: flex
+// 		justify-content: space-between
+// 		align-items: flex-start
+// 		padding-top: 32px
+// 	&_wrapper > div
+// 		width: 33%
+// 		&:nth-child(3)
+// 			display: flex
+// 			justify-content: flex-end
+// 	&_social
+// 		width: 160px
+// 		display: flex
+// 		justify-content: space-between
+// 		&_item
+// 			display: flex
+// 			justify-content: center
+// 			align-items: center
+// 			margin: 0 4px
+// 			width: 32px
+// 			height: 32px
+// 			background-color: #070716
+// 			border-radius: 100%
+// 			i
+// 				color: #fff
+// 	&_links
+// 		width: 390px
+// 		margin: 0 auto
+// 		&_main
+// 			display: flex
+// 			justify-content: space-between
+// 			padding: 0 10px
+// 			a
+// 				color: #070716
+// 				font-size: 15px
+// 				font-weight: 300
+// 				text-transform: uppercase
+// 		&_sub
+// 			display: flex
+// 			justify-content: space-between
+// 			margin-top: 10px
+// 			a
+// 				color: #999999
+// 				font-size: 11px
+// 				font-weight: 300
+// 				text-transform: uppercase
+// 		&_lang
+// 			display: block
+// 			margin: 0 auto
+// 			color: #1fbad6
+// 			font-size: 11px
+// 			font-weight: 400
+// 			margin-top: 19px
+// 			text-transform: uppercase
+// 			text-align: center

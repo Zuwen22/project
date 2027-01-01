@@ -10,32 +10,56 @@
     <link rel="stylesheet" href="css/style.min.css">
 </head>
 <body>
-    <header>
-        <nav>
+    <!-- <script src="https://kit.fontawesome.com/3795fa909b.js" crossorigin="anonymous"></script>      Для подключения шрифтов-->
+    <header id="home">
+        <nav aria-label="Основное меню">
             <div class="container">
-                <ul class="menu">
-                    <li class="menu_item"><a href="#" class="menu_link">Главная</a></li>
-                    <li class="menu_item"><a href="#" class="menu_link">Со своим автомобилем</a></li>
-                    <li class="menu_item"><a href="#" class="menu_link">На автомобиле компании</a></li>
-                    <li class="menu_item"><a href="#" class="menu_link">Требования</a></li>
-                    <li class="menu_item"><a href="#" class="menu_link">Контакты</a></li>
-                    <li class="menu_item"><a href="#" class="menu_link">Оставить заявку</a></li>
+                <button class="hamburger" type="button" aria-label="Меню"
+                        aria-expanded="false" aria-controls="main-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="menu" id="main-menu">
+                    <li class="menu_item">
+                        <a href="#home" class="menu_link">Главная</a>
+                    </li>
+                    <li class="menu_item">
+                        <a href="#own-car" class="menu_link">Со своим автомобилем</a>
+                    </li>
+                    <li class="menu_item">
+                        <a href="#company-car" class="menu_link">На автомобиле компании</a>
+                    </li>
+                    <li class="menu_item">
+                        <a href="#requirements" class="menu_link">Требования</a>
+                    </li>
+                    <li class="menu_item">
+                        <a href="#contacts" class="menu_link">Контакты</a>
+                    </li>
+                    <li class="menu_item">
+                        <a href="#documents" class="menu_link">Документы</a>
+                    </li>
                 </ul>
             </div>
         </nav>
-        <div class="subheader">
+
+        <div class="subheader" id="contacts">
             <div class="container">
-                <div class="row">
-                    <div class="col-md-4 offset-md-1">
-                        <a href="#" class="subheader_logo"><img src="icons/Uber.png" alt="logo"></a>
+                <div class="row align-items-center">
+                    <div class="col-6 col-md-5 offset-lg-1">
+                        <a href="#home" class="subheader_logo">
+                            <img src="icons/Uber.png" alt="Uber777.Moscow">
+                        </a>
                         <div class="subheader_official">Официальный партнёр Uber в Москве</div>
                     </div>
-                    <div class="col-md-2 offset-md-2">
-                        <div class="subheader_call">Звоните нам ежедневно</div>
-                        <a href="tel:88005553535" class="subheader_phone">8 800 555 35 35</a>
-                    </div>
-                    <div class="col-md-2">
-                        <button class="subheader_btn">заказать звонок</button>
+                    <div class="col-6 col-md-7 col-lg-5 subheader_contacts">
+                        <div>
+                            <div class="subheader_call">Звоните нам ежедневно</div>
+                            <a href="tel:88005553535" class="subheader_phone">8 800 555 35 35</a>
+                        </div>
+                        <a href="#benefits" class="subheader_btn">
+                            Преимущества
+                        </a>
                     </div>
                 </div>
             </div>
@@ -45,21 +69,23 @@
     <section class="promo">
         <div class="container">
             <div class="row">
-                <div class="col-md-10 offset-md-1">
+                <div class="col-md-12 offset-md-0 col-lg-10 offset-lg-1">
                     <h1 class="promo_header">КОМПАНИЯ UBER PARTNERS!</h1>
                     <h2 class="promo_subheader">ПРИГЛАШАЕМ ВОДИТЕЛЕЙ! НА СВОЕМ АВТО!</h2>
                     <div class="promo_descr">
-                        Компания UBER  динамически развивающаяся. Компания на рынке занимает лидирующее место среди таксомоторных компаний, Компания абсолютно прозрачная вы можете контролировать все процессы у себя в личном кабинете. Бонуcная система. Помимо выполненной работы по заказам, компания начисляет бонусы запиковое время.
+                        Компания UBER  динамически развивающаяся. Компания на рынке занимает лидирующее место среди таксомоторных компаний, Компания абсолютно прозрачная вы можете контролировать все процессы у себя в личном кабинете. Бонуcная система. Помимо выполненной работы по заказам, компания начисляет бонусы за пиковое время.
                         <br><br>
-                        Мы одни из партнеров и зарекомендовали себя как одна из лучших команд в городе Москве. Водители у насзарабатывают от 80000-120000 в месяц.
+                        Мы одни из партнеров и зарекомендовали себя как одна из лучших команд в городе Москве. Водители у нас зарабатывают от 80000-120000 в месяц.
                     </div>
-                    <button class="promo_btn">Отправить заявку</button>
+                    <a href="#req" class="promo_btn">
+                        Условия работы
+                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="eight_reasons">
+    <section class="eight_reasons" id="benefits">
         <div class="container">
             <div class="label">преимущества</div>
             <h2 class="title">8 причин начать работать с нами</h2>
@@ -73,7 +99,7 @@
                 <div class="col-md-6">
                     <div class="eight_items">
                         <div class="eight_elipse">
-                            <img src="icons/8_section/icon1.png" alt="icon1" class="eight_icons">
+                            <img src="icons/8_section/icon1.png" alt="" class="eight_icons">
                         </div>
                         <div class="eight_text">
                             <span>Никаких наличных, оплата происходит автоматически</span>
@@ -85,7 +111,7 @@
                 <div class="col-md-6">
                     <div class="eight_items">
                         <div class="eight_elipse">
-                            <img src="icons/8_section/icon2.png" alt="icon2" class="eight_icons">
+                            <img src="icons/8_section/icon2.png" alt="" class="eight_icons">
                         </div>
                         <div class="eight_text">
                             <span>Комиссия 8% + БОНУСЫ</span>
@@ -97,7 +123,7 @@
                 <div class="col-md-6">
                     <div class="eight_items">
                         <div class="eight_elipse">
-                            <img src="icons/8_section/icon3.png" alt="icon3" class="eight_icons">
+                            <img src="icons/8_section/icon3.png" alt="" class="eight_icons">
                         </div>
                         <div class="eight_text">
                             <span>Высокий доход с гарантированными выплатами</span>
@@ -109,20 +135,19 @@
                 <div class="col-md-6">
                     <div class="eight_items">
                         <div class="eight_elipse">
-                            <img src="icons/8_section/icon4.png" alt="icon4" class="eight_icons">
+                            <img src="icons/8_section/icon4.png" alt="" class="eight_icons">
                         </div>
                         <div class="eight_text">
                             <span>Работа в удобное время, никаких графиков</span>
                             <br>
-                            Вы просто нажимаете кнопку выйти на линию для начала работы, когда решите закончить, нажимаете выйти с линии. Вы можете подраба-
-                            тывать только утром, вечером, в выходные или праздничные дни!
+                            Вы просто нажимаете кнопку выйти на линию для начала работы, когда решите закончить, нажимаете выйти с линии. Вы можете подрабатывать только утром, вечером, в выходные или праздничные дни!
                         </div>
                     </div>
                 </div>
                 <div class="col-md-6">
                     <div class="eight_items">
                         <div class="eight_elipse">
-                            <img src="icons/8_section/icon5.png" alt="icon5" class="eight_icons">
+                            <img src="icons/8_section/icon5.png" alt="" class="eight_icons">
                         </div>
                         <div class="eight_text">
                             <span>Комфортное, прозрачное и простое подключение</span>
@@ -134,7 +159,7 @@
                 <div class="col-md-6">
                     <div class="eight_items">
                         <div class="eight_elipse">
-                            <img src="icons/8_section/icon6.png" alt="icon6" class="eight_icons">
+                            <img src="icons/8_section/icon6.png" alt="" class="eight_icons">
                         </div>
                         <div class="eight_text">
                             <span>Всегда большое количество заказов</span>
@@ -146,7 +171,7 @@
                 <div class="col-md-6">
                     <div class="eight_items">
                         <div class="eight_elipse">
-                            <img src="icons/8_section/icon7.png" alt="icon7" class="eight_icons">
+                            <img src="icons/8_section/icon7.png" alt="" class="eight_icons">
                         </div>
                         <div class="eight_text">
                             <span>Круглосуточная поддержка</span>
@@ -158,7 +183,7 @@
                 <div class="col-md-6">
                     <div class="eight_items">
                         <div class="eight_elipse">
-                            <img src="icons/8_section/icon8.png" alt="icon8" class="eight_icons">
+                            <img src="icons/8_section/icon8.png" alt="" class="eight_icons">
                         </div>
                         <div class="eight_text">
                             <span>Без шашечек и наклеек</span>
@@ -171,53 +196,77 @@
         </div>
     </section>
 
-    <section class="mobile">
+    <section class="mobile" id="app">
         <div class="container">
             <div class="label">возможности</div>
             <h2 class="title">мобильное приложение убер</h2>
             <div class="subtitle">Сделайте заказ, совершите поездку и оплатите ее стоимость, используя свой мобильный телефон</div>
 
             <div class="row">
-                <div class="col-md-4">
+                <div class="col-sm-6 col-lg-4">
                     <div class="mobile_item mobile_item_1">
-                        <div class="mobile_item_subtitle">оформление заказа одним касанием</div>
-                        <!-- <div class="mobile_item_plus"><img src="icons/plus.png" alt="plus"></div> -->
-                        <div class="mobile_item_plus"></div>
+                        <details>
+                            <summary class="mobile_item_subtitle">
+                                оформление заказа одним касанием
+                                <span class="mobile_item_plus" aria-hidden="true"></span>
+                            </summary>
+                            <p>Укажите точку подачи и место назначения, затем подтвердите заказ в приложении.</p>
+                        </details>
                     </div>
                 </div>
-                <div class="col-md-4">
+                <div class="col-sm-6 col-lg-4">
                     <div class="mobile_item mobile_item_2">
-                        <div class="mobile_item_subtitle">надежная подача</div>
-                        <!-- <div class="mobile_item_plus"><img src="icons/plus.png" alt="plus"></div> -->
-                        <div class="mobile_item_plus"></div>
+                        <details>
+                            <summary class="mobile_item_subtitle">
+                                надежная подача
+                                <span class="mobile_item_plus" aria-hidden="true"></span>
+                            </summary>
+                            <p>Следите за движением автомобиля на карте и проверяйте время прибытия.</p>
+                        </details>
                     </div>
                 </div>
-                <div class="col-md-4">
+                <div class="col-sm-6 col-lg-4">
                     <div class="mobile_item mobile_item_3">
-                        <div class="mobile_item_subtitle">прозрачные цены</div>
-                        <!-- <div class="mobile_item_plus"><img src="icons/plus.png" alt="plus"></div> -->
-                        <div class="mobile_item_plus"></div>
+                        <details>
+                            <summary class="mobile_item_subtitle">
+                                прозрачные цены
+                                <span class="mobile_item_plus" aria-hidden="true"></span>
+                            </summary>
+                            <p>Сравните стоимость поездки для разных классов автомобилей перед заказом.</p>
+                        </details>
                     </div>
                 </div>
-                <div class="col-md-4">
+                <div class="col-sm-6 col-lg-4">
                     <div class="mobile_item mobile_item_4">
-                        <div class="mobile_item_subtitle">безналичная оплата</div>
-                        <!-- <div class="mobile_item_plus"><img src="icons/plus.png" alt="plus"></div> -->
-                        <div class="mobile_item_plus"></div>
+                        <details>
+                            <summary class="mobile_item_subtitle">
+                                безналичная оплата
+                                <span class="mobile_item_plus" aria-hidden="true"></span>
+                            </summary>
+                            <p>Выберите карту в приложении. После поездки оплата спишется автоматически.</p>
+                        </details>
                     </div>
                 </div>
-                <div class="col-md-4">
+                <div class="col-sm-6 col-lg-4">
                     <div class="mobile_item mobile_item_5">
-                        <div class="mobile_item_subtitle">обратная связь</div>
-                        <!-- <div class="mobile_item_plus"><img src="icons/plus.png" alt="plus"></div> -->
-                        <div class="mobile_item_plus"></div>
+                        <details>
+                            <summary class="mobile_item_subtitle">
+                                обратная связь
+                                <span class="mobile_item_plus" aria-hidden="true"></span>
+                            </summary>
+                            <p>После поездки поставьте оценку и оставьте отзыв о работе водителя.</p>
+                        </details>
                     </div>
                 </div>
-                <div class="col-md-4">
+                <div class="col-sm-6 col-lg-4">
                     <div class="mobile_item mobile_item_6">
-                        <div class="mobile_item_subtitle">разделить стоимость поездки</div>
-                        <!-- <div class="mobile_item_plus"><img src="icons/plus.png" alt="plus"></div> -->
-                        <div class="mobile_item_plus"></div>
+                        <details>
+                            <summary class="mobile_item_subtitle">
+                                разделить стоимость поездки
+                                <span class="mobile_item_plus" aria-hidden="true"></span>
+                            </summary>
+                            <p>Если функция доступна, предложите попутчикам разделить оплату в приложении.</p>
+                        </details>
                     </div>
                 </div>
             </div>
@@ -248,99 +297,95 @@
         </div>
     </section>
 
-    <section class="require">
+    <section class="require" id="req">
         <div class="container">
             <div class="label">возможности</div>
             <h2 class="title">условия и требования</h2>
             <div class="row">
                 <div class="col-md-6">
-                    <div class="require_block">
+                    <div class="require_block" id="own-car">
                         <div class="require_title">УСЛОВИЯ: со своим авто:</div>
                         <ul class="require_list">
                             <li>Подключаем к системе UBER  под 10%</li>
                             <li>Ни каких взносов  0%!</li>
                             <li>Можем подключать удаленно без приезда в офис</li>
                             <li>ИП не требуется</li>
-                            <li>Заказы распределяются без учета рейтинга ближай-<br>
-                                шим водителям</li>
+                            <li>Заказы распределяются без учета рейтинга ближайшим водителям</li>
                             <li>Работа только по безналичному расчету</li>
-                            <li>Деньги перечисляем на карту водителю или наличны-<br>
-                                ми в офисе</li>
+                            <li>Деньги перечисляем на карту водителю или наличными в офисе</li>
                         </ul>
                         <div class="require_descr">В день заработок составляет 7000-12000р + бонус 3000т рублей</div>
                     </div>
                 </div>
-                <div class="col-md-6"><div class="require_block">
-                    <div class="require_title">УСЛОВИЯ: на авто компании:</div>
-                    <ul class="require_list">
-                        <li>Предоставляем авто без залога</li>
-                        <li>Без ежедневных выплат по аренде</li>
-                        <li>Среда пятница и суббота работа на компанию осталь-<br>
-                            ные дни вы работаете на себя</li>
-                    </ul>
-                </div></div>
-                <div class="col-md-6"><div class="require_block require_block_nmb warning">
-                    <div class="require_title">ТРЕБОВАНИЕ:</div>
-                    <ul class="require_list">
-                        <li>Наличие автомобиля без рекламы</li>
-                        <li>Автомобиль не должен быть желтый и не с желтыми <br>
-                            номерами</li>
-                        <li>Машина не старше 3 лет</li>
-                        <li>Стаж вождения не менее 3 лет</li>
-                        <li>Девайс на системе андроид 4.0 и выше(самсунг)</li>
-                    </ul>
-                </div></div>
-                <div class="col-md-6"><div class="require_block require_block_nmb warning">
-                    <div class="require_title">ДОКУМЕНТЫ:</div>
-                    <ul class="require_list">
-                        <li>Права 2 стороны</li>
-                        <li>Паспорт лицевая сторона</li>
-                        <li>СтС</li>
-                        <li>Лицензия (если есть)</li>
-                        <li>Номер телефона</li>
-                        <li>Номер карты для перечисления денег(указать в письме)!</li>
-                    </ul>
-                </div></div>
+                <div class="col-md-6">
+                    <div class="require_block" id="company-car">
+                        <div class="require_title">УСЛОВИЯ: на авто компании:</div>
+                        <ul class="require_list">
+                            <li>Предоставляем авто без залога</li>
+                            <li>Без ежедневных выплат по аренде</li>
+                            <li>Среда пятница и суббота работа на компанию остальные дни вы работаете на себя</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="require_block require_block_nmb warning" id="requirements">
+                        <div class="require_title">ТРЕБОВАНИЕ:</div>
+                        <ul class="require_list">
+                            <li>Наличие автомобиля без рекламы</li>
+                            <li>Автомобиль не должен быть желтый и не с желтыми номерами</li>
+                            <li>Машина не старше 3 лет</li>
+                            <li>Стаж вождения не менее 3 лет</li>
+                            <li>Девайс на системе андроид 4.0 и выше(самсунг)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="require_block require_block_nmb warning" id="documents">
+                        <div class="require_title">ДОКУМЕНТЫ:</div>
+                        <ul class="require_list">
+                            <li>Права 2 стороны</li>
+                            <li>Паспорт лицевая сторона</li>
+                            <li>СтС</li>
+                            <li>Лицензия (если есть)</li>
+                            <li>Номер телефона</li>
+                            <li>Номер карты для перечисления денег(указать в письме)!</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <section class="world">
+    <section class="world" id="cities">
         <div class="container">
             <div class="label label_white">города</div>
             <h2 class="title title_white">По всему миру</h2>
             <div class="subtitle subtitle_white">Мы в вашем городе и по всему миру</div>
-            <img src="img/World/world_bg.jpg" alt="World" class="world_bg">
-            
-            <a href="#" class="world_allcities">посмотреть все города</a>
+            <img src="img/World/world_bg.jpg" alt="" class="world_bg">
+            <a href="#home" class="world_allcities">
+                вернуться наверх
+            </a>
         </div>
     </section>
 
     <footer>
         <div class="container">
-            <div class="row">
-                <div class="col-md-6 offset-md-3">
-                    <div class="flex_cont">
-                        <a href="#" class="flex-foo flex-foo-black">на главную</a>
-                        <a href="#" class="flex-foo flex-foo-black">города</a>
-                        <a href="#" class="flex-foo flex-foo-black">для водителей</a>
-                        <a href="#" class="flex-foo flex-foo-grey">центр поддержки</a>
-                        <a href="#" class="flex-foo flex-foo-grey">вакансии</a>
-                        <a href="#" class="flex-foo flex-foo-grey">разработчики</a>
-                        <a href="#" class="flex-foo flex-foo-grey">блог</a>
-                        <a href="#" class="flex-foo flex-foo-grey">о нас</a>
-                        <a href="#" class="flex-foo">русский</a>
-                    </div>
+            <div class="flex_cont">
+                <div class="footer_main">
+                    <a href="#home">на главную</a>
+                    <a href="#cities">города</a>
+                    <a href="#req">для водителей</a>
                 </div>
+                <div class="footer_more">
+                    <a href="#benefits">преимущества</a>
+                    <a href="#app">приложение</a>
+                    <a href="#requirements">требования</a>
+                    <a href="#documents">документы</a>
+                    <a href="#contacts">контакты</a>
+                </div>
+                <span lang="ru">Русский</span>
             </div>
         </div>
-        <div class="flex_cont_2">
-            <div class="flex_rounded"></div>
-            <div class="flex_rounded"></div>
-            <div class="flex_rounded"></div>
-            <div class="flex_rounded"></div>
-        </div>
-        <img src="icons/links.png" alt="links">
     </footer>
     <!-- 
     <section class="world">
@@ -349,7 +394,7 @@
             <h2 class="title title_white">По всему миру</h2>
             <div class="subtitle subtitle_white">Мы в вашем городе и по всему миру</div>
 
-            <a href="#" class="world_link">посмотреть все города</a>
+            <a href="#" class="world_link">вернуться наверх</a>
         </div>
     </section>
     
@@ -405,5 +450,6 @@
             </div>
         </div>
     </footer> -->
+    <script src="js/script.js"></script>
 </body>
 </html>
